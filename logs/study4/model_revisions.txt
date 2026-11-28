@@ -1,0 +1,7 @@
+google/gemma-4-12B-it 43c9d014b231474fa7212dbb48a762566c2b255d
+allenai/Olmo-3-7B-Instruct 6e5971d9eba42665f5bd5a0fcf047f299ce1dccc
+Qwen/Qwen3-8B b968826d9c46dd6066d109eabc6255188de91218
+google/gemma-4-E4B-it 4ecc2ba63bcac23ba4a767fc87025b1450f84c9c
+Qwen/Qwen3-4B 1cfa9a7208912126459214e8b04321603b3df60c
+google/gemma-4-E2B-it 4adf15748de9e1a0097b6274cee9c15836c41c37
+microsoft/Phi-3.5-mini-instruct 2fe192450127e6a83f7441aef6e3ca586c338b77

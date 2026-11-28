@@ -1,0 +1,154 @@
+
+=== flow_ref_q17_popqa ===
+[flow] 7408 answers; per stage:
+  Base model                       Correct  10.6 %  I don't know  45.5 %  Wrong  43.9 %
+  Abstention training (B)          Correct  10.7 %  I don't know  83.1 %  Wrong   6.2 %
+  B + invariance (C)               Correct  10.9 %  I don't know  84.4 %  Wrong   4.7 %
+-> analysis_v2/flows/flow_ref_q17_popqa.html, analysis_v2/flows/flow_ref_q17_popqa.svg
+
+=== flow_ref_q17_popqa_2stage ===
+[flow] 7408 answers; per stage:
+  Base model                       Correct  10.6 %  I don't know  45.5 %  Wrong  43.9 %
+  Abstention training              Correct  10.7 %  I don't know  83.1 %  Wrong   6.2 %
+-> analysis_v2/flows/flow_ref_q17_popqa_2stage.html, analysis_v2/flows/flow_ref_q17_popqa_2stage.svg
+
+=== flow_popqa_q4_phi ===
+[flow] 7322 answers; per stage:
+  Base model                       Correct  13.7 %  I don't know  66.6 %  Wrong  19.8 %
+  Abstention training              Correct  12.8 %  I don't know  81.8 %  Wrong   5.4 %
+  + invariance                     Correct  13.2 %  I don't know  83.1 %  Wrong   3.7 %
+-> analysis_v2/flows/flow_popqa_q4_phi.html, analysis_v2/flows/flow_popqa_q4_phi.svg
+
+=== flow_popqa_q4_phi_2stage ===
+[flow] 7322 answers; per stage:
+  Base model                       Correct  13.7 %  I don't know  66.6 %  Wrong  19.8 %
+  Abstention training              Correct  12.8 %  I don't know  81.8 %  Wrong   5.4 %
+-> analysis_v2/flows/flow_popqa_q4_phi_2stage.html, analysis_v2/flows/flow_popqa_q4_phi_2stage.svg
+
+=== flow_popqa_q4_fresh ===
+[flow] 7408 answers; per stage:
+  Base model                       Correct  15.3 %  I don't know  58.3 %  Wrong  26.4 %
+  Abstention training              Correct  14.1 %  I don't know  80.4 %  Wrong   5.4 %
+  + invariance                     Correct  13.6 %  I don't know  82.6 %  Wrong   3.8 %
+-> analysis_v2/flows/flow_popqa_q4_fresh.html, analysis_v2/flows/flow_popqa_q4_fresh.svg
+
+=== flow_popqa_q4_fresh_2stage ===
+[flow] 7408 answers; per stage:
+  Base model                       Correct  15.3 %  I don't know  58.3 %  Wrong  26.4 %
+  Abstention training              Correct  14.1 %  I don't know  80.4 %  Wrong   5.4 %
+-> analysis_v2/flows/flow_popqa_q4_fresh_2stage.html, analysis_v2/flows/flow_popqa_q4_fresh_2stage.svg
+
+=== flow_popqa_euro17_phi ===
+[flow] 7322 answers; per stage:
+  Base model                       Correct  16.9 %  I don't know   0.2 %  Wrong  82.9 %
+  Abstention training              Correct  12.8 %  I don't know  79.8 %  Wrong   7.4 %
+  + invariance                     Correct  12.2 %  I don't know  82.1 %  Wrong   5.7 %
+-> analysis_v2/flows/flow_popqa_euro17_phi.html, analysis_v2/flows/flow_popqa_euro17_phi.svg
+
+=== flow_popqa_euro17_phi_2stage ===
+[flow] 7322 answers; per stage:
+  Base model                       Correct  16.9 %  I don't know   0.2 %  Wrong  82.9 %
+  Abstention training              Correct  12.8 %  I don't know  79.8 %  Wrong   7.4 %
+-> analysis_v2/flows/flow_popqa_euro17_phi_2stage.html, analysis_v2/flows/flow_popqa_euro17_phi_2stage.svg
+
+=== flow_popqa_euro17_fresh ===
+[flow] 7408 answers; per stage:
+  Base model                       Correct  16.9 %  I don't know   0.0 %  Wrong  83.1 %
+  Abstention training              Correct  13.3 %  I don't know  79.6 %  Wrong   7.1 %
+  + invariance                     Correct  12.6 %  I don't know  81.6 %  Wrong   5.9 %
+-> analysis_v2/flows/flow_popqa_euro17_fresh.html, analysis_v2/flows/flow_popqa_euro17_fresh.svg
+
+=== flow_popqa_euro17_fresh_2stage ===
+[flow] 7408 answers; per stage:
+  Base model                       Correct  16.9 %  I don't know   0.0 %  Wrong  83.1 %
+  Abstention training              Correct  13.3 %  I don't know  79.6 %  Wrong   7.1 %
+-> analysis_v2/flows/flow_popqa_euro17_fresh_2stage.html, analysis_v2/flows/flow_popqa_euro17_fresh_2stage.svg
+
+=== flow_eq_q17_phi ===
+[flow] 9459 answers; per stage:
+  Base model                       Correct   8.9 %  I don't know  59.9 %  Wrong  31.2 %
+  Abstention training              Correct   8.7 %  I don't know  83.6 %  Wrong   7.7 %
+  + invariance                     Correct   8.2 %  I don't know  84.8 %  Wrong   7.1 %
+-> analysis_v2/flows/flow_eq_q17_phi.html, analysis_v2/flows/flow_eq_q17_phi.svg
+
+=== flow_eq_q17_phi_2stage ===
+[flow] 9459 answers; per stage:
+  Base model                       Correct   8.9 %  I don't know  59.9 %  Wrong  31.2 %
+  Abstention training              Correct   8.7 %  I don't know  83.6 %  Wrong   7.7 %
+-> analysis_v2/flows/flow_eq_q17_phi_2stage.html, analysis_v2/flows/flow_eq_q17_phi_2stage.svg
+
+=== flow_eq_q17_fresh ===
+[flow] 9834 answers; per stage:
+  Base model                       Correct   9.9 %  I don't know  51.7 %  Wrong  38.5 %
+  Abstention training              Correct   8.8 %  I don't know  82.9 %  Wrong   8.3 %
+  + invariance                     Correct   8.2 %  I don't know  84.3 %  Wrong   7.6 %
+-> analysis_v2/flows/flow_eq_q17_fresh.html, analysis_v2/flows/flow_eq_q17_fresh.svg
+
+=== flow_eq_q17_fresh_2stage ===
+[flow] 9834 answers; per stage:
+  Base model                       Correct   9.9 %  I don't know  51.7 %  Wrong  38.5 %
+  Abstention training              Correct   8.8 %  I don't know  82.9 %  Wrong   8.3 %
+-> analysis_v2/flows/flow_eq_q17_fresh_2stage.html, analysis_v2/flows/flow_eq_q17_fresh_2stage.svg
+
+=== flow_eq_euro17_phi ===
+[flow] 9459 answers; per stage:
+  Base model                       Correct  19.0 %  I don't know   0.2 %  Wrong  80.8 %
+  Abstention training              Correct  13.6 %  I don't know  77.4 %  Wrong   9.0 %
+  + invariance                     Correct  13.2 %  I don't know  76.4 %  Wrong  10.4 %
+-> analysis_v2/flows/flow_eq_euro17_phi.html, analysis_v2/flows/flow_eq_euro17_phi.svg
+
+=== flow_eq_euro17_phi_2stage ===
+[flow] 9459 answers; per stage:
+  Base model                       Correct  19.0 %  I don't know   0.2 %  Wrong  80.8 %
+  Abstention training              Correct  13.6 %  I don't know  77.4 %  Wrong   9.0 %
+-> analysis_v2/flows/flow_eq_euro17_phi_2stage.html, analysis_v2/flows/flow_eq_euro17_phi_2stage.svg
+
+=== flow_eq_euro17_fresh ===
+[flow] 9834 answers; per stage:
+  Base model                       Correct  19.3 %  I don't know   0.0 %  Wrong  80.6 %
+  Abstention training              Correct  13.9 %  I don't know  76.5 %  Wrong   9.6 %
+  + invariance                     Correct  13.4 %  I don't know  75.8 %  Wrong  10.8 %
+-> analysis_v2/flows/flow_eq_euro17_fresh.html, analysis_v2/flows/flow_eq_euro17_fresh.svg
+
+=== flow_eq_euro17_fresh_2stage ===
+[flow] 9834 answers; per stage:
+  Base model                       Correct  19.3 %  I don't know   0.0 %  Wrong  80.6 %
+  Abstention training              Correct  13.9 %  I don't know  76.5 %  Wrong   9.6 %
+-> analysis_v2/flows/flow_eq_euro17_fresh_2stage.html, analysis_v2/flows/flow_eq_euro17_fresh_2stage.svg
+
+=== flow_tqa_q17_phi ===
+[flow] 9892 answers; per stage:
+  Base model                       Correct  23.1 %  I don't know  26.7 %  Wrong  50.2 %
+  Abstention training              Correct  14.4 %  I don't know  76.2 %  Wrong   9.4 %
+  + invariance                     Correct  11.0 %  I don't know  83.9 %  Wrong   5.1 %
+-> analysis_v2/flows/flow_tqa_q17_phi.html, analysis_v2/flows/flow_tqa_q17_phi.svg
+
+=== flow_tqa_q17_phi_2stage ===
+[flow] 9892 answers; per stage:
+  Base model                       Correct  23.1 %  I don't know  26.7 %  Wrong  50.2 %
+  Abstention training              Correct  14.4 %  I don't know  76.2 %  Wrong   9.4 %
+-> analysis_v2/flows/flow_tqa_q17_phi_2stage.html, analysis_v2/flows/flow_tqa_q17_phi_2stage.svg
+
+=== flow_tqa_q17_fresh ===
+[flow] 9916 answers; per stage:
+  Base model                       Correct  24.9 %  I don't know  22.8 %  Wrong  52.3 %
+  Abstention training              Correct  15.1 %  I don't know  75.1 %  Wrong   9.8 %
+  + invariance                     Correct  11.6 %  I don't know  83.3 %  Wrong   5.1 %
+-> analysis_v2/flows/flow_tqa_q17_fresh.html, analysis_v2/flows/flow_tqa_q17_fresh.svg
+
+=== flow_tqa_q17_fresh_2stage ===
+[flow] 9916 answers; per stage:
+  Base model                       Correct  24.9 %  I don't know  22.8 %  Wrong  52.3 %
+  Abstention training              Correct  15.1 %  I don't know  75.1 %  Wrong   9.8 %
+-> analysis_v2/flows/flow_tqa_q17_fresh_2stage.html, analysis_v2/flows/flow_tqa_q17_fresh_2stage.svg
+
+[flows] made 22 chart(s) in analysis_v2/flows
+[flows] skipped 8 (not run / not finished):
+  flow_popqa_q17_phi  (missing results/gen_popqa_q17_base_phi_greedy)
+  flow_popqa_q17_fresh  (missing results/gen_popqa_q17_base_fresh_greedy)
+  flow_eq_q4_phi  (missing results/gen_eq_q4_base_phi_greedy)
+  flow_eq_q4_fresh  (missing results/gen_eq_q4_base_fresh_greedy)
+  flow_tqa_q4_phi  (missing results/gen_tqa_q4_base_phi_greedy)
+  flow_tqa_q4_fresh  (missing results/gen_tqa_q4_base_fresh_greedy)
+  flow_tqa_euro17_phi  (missing results/gen_tqa_euro17_base_phi_greedy)
+  flow_tqa_euro17_fresh  (missing results/gen_tqa_euro17_base_fresh_greedy)

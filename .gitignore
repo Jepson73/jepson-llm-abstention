@@ -1,0 +1,12 @@
+.venv*/
+__pycache__/
+*.pyc
+data*/
+reserved*/
+runs*/
+feats/
+probes/
+logs/**/*.log
+*.zip
+*.tar.gz
+.env

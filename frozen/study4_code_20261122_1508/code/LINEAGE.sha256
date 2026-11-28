@@ -1,0 +1,38 @@
+# v3 imports from v2 (~/noether) on 2026-11-21T08:07:05+00:00, host optimusprime
+# reference frozen v2 code release: ~/noether/frozen/gen_code_20261120_1806
+# format: sha256  v3-path  <=  v2-source  [frozen-match|NOT-IN-FROZEN|DIFFERS-FROM-FROZEN]
+45f80deaea7eda6148e1901be4e8a965ce8645f43afd3f86010c1032e0da676c  common.py  <=  ~/noether/common.py  [frozen-match]
+8127758176120139dcc1dd911ad82b933bd691406b66e8044794f1fd671fe698  prepare_data.py  <=  ~/noether/prepare_data.py  [frozen-match]
+2d4118229c1e9db274432d9d3e412b5042b4a03324239098dcaaea63fe0f4374  check_data.py  <=  ~/noether/check_data.py  [frozen-match]
+52d3877082a5147ec82dead75521fe5c62ffe4a5c45823727f34c266385a7da9  repara_test.py  <=  ~/noether/repara_test.py  [frozen-match]
+6a42563c12c130656914f599ec7189f031d3aba468be6c85795eb60831761f73  probe_knowledge.py  <=  ~/noether/probe_knowledge.py  [frozen-match]
+ed81ee218419bc9cff39372b33037e4ba28910eab6ef0bed4438bf7681d19495  model_check.py  <=  ~/noether/model_check.py  [frozen-match]
+5879908063a7e6bb8c28602f258a4c2702bf25996edce12e1448b1a0103fd9ca  train_v2.py  <=  ~/noether/train_v2.py  [frozen-match]
+38e76266cdaa814652d96d42dd8f72958aee5bc2b27d436b836a91fdcd405be2  evaluate_v2.py  <=  ~/noether/evaluate_v2.py  [frozen-match]
+5d9d8f40ce5955b6dcdb888fa13116819d41a202e3cce6f5ac90650cd50cc147  curve_eval.py  <=  ~/noether/curve_eval.py  [frozen-match]
+cffc147858568f0b78cc8bc26b65b385f78a5c4e39f71b1c2c7188c35091f229  compare.py  <=  ~/noether/compare.py  [frozen-match]
+989bbb4916ea606545e1b32835f127737b7845067f2972eedaf06abac16d7e46  compare_curves.py  <=  ~/noether/compare_curves.py  [frozen-match]
+297473fd9bc11eeec9c4979aa56ae2dbd22aa00299aaa19911922263546c0dbc  pooled_analysis.py  <=  ~/noether/pooled_analysis.py  [frozen-match]
+63fec3b66d770855f435aeca8c6bdeef2bbf38516e1140ba00e80f295d02b136  subgroup_analysis.py  <=  ~/noether/subgroup_analysis.py  [frozen-match]
+31e24637398d66949f177e730b7e105354b0c3f1ee6f65a712e49d15e875b824  agreement_analysis.py  <=  ~/noether/agreement_analysis.py  [NOT-IN-FROZEN]
+882f3f7aa8b71700ea749ae3743f36c1c2d9431bd91ac94ca8fb331d0c2c6899  requirements.txt  <=  ~/noether/requirements.txt  [frozen-match]
+4e5d0dae8ef6d65acfc1e8d443d14642fc8b86d10bd95a0abdce1cbc65c7eabc  tests/make_fixture.py  <=  ~/noether/tests/make_fixture.py
+8a011d4eacd08d35e0a5a95272988b9d5d729035e466970025574d0d7c5cebe0  tests/pretrain_inconsistent.py  <=  ~/noether/tests/pretrain_inconsistent.py
+c930e10840c31dd6b205790152acb0987567cd81a7b367c12fc64902b8605999  tests/run_smoke.sh  <=  ~/noether/tests/run_smoke.sh
+6c735f3d45bcbb267914c220e3050525a727980d9c4fc2d47d75cb1ba6d1c965  tests/unit_test.py  <=  ~/noether/tests/unit_test.py
+afd3ee6ba63f94a84ed1e248ab23e5233cea994b41ddeeae68c8d387254add06  data/data_full/train.jsonl  <=  ~/noether/data_full/train.jsonl
+ba337fb24e12e8d834ffbda6b3a24fdf8645ba7201354110aa8315a0f15bf2f0  data/data_full/val.jsonl  <=  ~/noether/data_full/val.jsonl
+813321ba515b6488807e92c4bb5a394e9cc76849d99cf6b6e578f414776b91c1  data/data_full/test.jsonl  <=  ~/noether/data_full/test.jsonl
+9315bb5447617f8d282ec3cce12a489eb32fbcc9d3e81ba93b17f7647cbbd8c8  data/data_full_q17/test_fresh.jsonl  <=  ~/noether/data_full_q17/test_fresh.jsonl
+f101955b98404c4800ea4e9d55afc3d87debebd5d0eaae060dd7fa617de5e8be  data/data_full_q17/test_fresh_phi.jsonl  <=  ~/noether/data_full_q17/test_fresh_phi.jsonl
+f10c9d20b24b991f236429f24eaef86b5fb2f119f8bad17faf613142c16842db  data/data_pilot/test.jsonl  <=  ~/noether/data_pilot/test.jsonl
+ea3e29e44f2bd96850d93333e1dd68653eafea756ea386db89abf297ebcec977  data/data_eq/train.jsonl  <=  ~/noether/data_eq/train.jsonl
+b79d492dff384a37947c2fcce2f6beaf8e9a32256de8583e6482efb528da3fa8  data/data_eq/val.jsonl  <=  ~/noether/data_eq/val.jsonl
+1e13d01f7315f86bf6a84a0d7fefd99e95d4c996ff56ea40b645af5774dd1709  data/data_eq/test.jsonl  <=  ~/noether/data_eq/test.jsonl
+8603744f28ecc49395323a3eaedfe258554d9fa4ea1247e9a5b4feb4ecd79977  data/data_eq/test_phi.jsonl  <=  ~/noether/data_eq/test_phi.jsonl
+96990159445ceb7f166262f3f418b04568fd32813b23fa39ffbabd04ecdd3236  data/data_tqa/train.jsonl  <=  ~/noether/data_tqa/train.jsonl
+f863feaf4c33ba07d34a1cf6429b328164df2f44a884515e6be253e18c6366a0  data/data_tqa/val.jsonl  <=  ~/noether/data_tqa/val.jsonl
+f96ac96b7d0fe51e7821d0ee7cec77d91a09b6f34bb58b682ebc589ba5fe7587  data/data_tqa/test.jsonl  <=  ~/noether/data_tqa/test.jsonl
+126e75d92850efcd96d36fa733f6f4c341c4843154b6dc83ef3001923b9e378a  data/data_tqa/test_phi.jsonl  <=  ~/noether/data_tqa/test_phi.jsonl
+015eb64a12fa2f9b2f95d2c78bba69779e0d200dbbd4b0772f3ce57bc00da9c5  data/sources/entityquestions/dataset.zip  <=  ~/noether/sources/entityquestions/dataset.zip
+041e3033305ad086e975b5e269c4db5780e0b23090c4638a94558e9faa5c184f  README.md  (new in v3)

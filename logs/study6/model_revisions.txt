@@ -1,0 +1,5 @@
+Qwen/Qwen3-1.7B 70d244cc86ccca08cf5af4e1e306ecf908b1ad5e
+Qwen/Qwen3-4B 1cfa9a7208912126459214e8b04321603b3df60c
+google/gemma-4-E2B-it 4adf15748de9e1a0097b6274cee9c15836c41c37
+google/gemma-4-E4B-it 4ecc2ba63bcac23ba4a767fc87025b1450f84c9c
+microsoft/Phi-3.5-mini-instruct 2fe192450127e6a83f7441aef6e3ca586c338b77

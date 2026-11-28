@@ -1,0 +1,5 @@
+[flow] 7408 answers; per stage:
+  Base model                       Correct  10.6 %  I don't know  45.5 %  Wrong  43.9 %
+  Abstention training (B)          Correct  10.7 %  I don't know  83.1 %  Wrong   6.2 %
+  B + invariance (C)               Correct  10.9 %  I don't know  84.4 %  Wrong   4.7 %
+-> analysis_v2/flow_q17_popqa.html, analysis_v2/flow_q17_popqa.svg

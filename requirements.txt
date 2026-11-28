@@ -1,0 +1,6 @@
+torch>=2.4
+transformers>=4.56
+peft>=0.17
+datasets>=3.0
+accelerate>=1.0
+bitsandbytes>=0.45   # only needed for --load_in_4bit
