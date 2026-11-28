@@ -5,7 +5,7 @@ Private details (home and backup paths, host names, LAN addresses, e-mail) were 
 | File | Original SHA256 | Public SHA256 |
 |---|---|---|
 | `LINEAGE.sha256` | `753b4db6bb4462ca7fe8383d06baabe5f38ee299b1ed0b68a2ff52a9227871c1` | `78a80c89a2c1fd13513133f69d979941ab3c1b27df96eb39e1a9a2a6294a3521` |
-| `README.md` | `b3d4581aa856ac5037fc9421c85b9f07dc3c6994bcfef8d77663c9f5c151d17d` | `ccfc9a03c8659568e4f6f3ce1e9a45be65b4f10e274f86c640fd08c1a95a8703` |
+| `README.md` | `24d793d4513451c78a85f26254ee3aa0f16430764bb38d22524e32b7f3ec4b45` | `201867c808e46f8dbb1cf890e60b16ff7754199dbd9cfb5cc12a8f4067e1914f` |
 | `frozen/study1_code_20261121_1325/code/LINEAGE.sha256` | `753b4db6bb4462ca7fe8383d06baabe5f38ee299b1ed0b68a2ff52a9227871c1` | `78a80c89a2c1fd13513133f69d979941ab3c1b27df96eb39e1a9a2a6294a3521` |
 | `frozen/study1_code_20261121_1325/code/README.md` | `b7247ec1ec56b0bf2d0dac665922f2373ef3722b1f9c6c9b845f46cadc02b026` | `1fd7baf00affd4733ecaa35387b64e653f1f81ad549dd0b270b1bfa408746c3a` |
 | `frozen/study2_code_20261121_1428/code/LINEAGE.sha256` | `753b4db6bb4462ca7fe8383d06baabe5f38ee299b1ed0b68a2ff52a9227871c1` | `78a80c89a2c1fd13513133f69d979941ab3c1b27df96eb39e1a9a2a6294a3521` |

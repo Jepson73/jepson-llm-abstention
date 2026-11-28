@@ -31,6 +31,7 @@ Accuracy is measured at a strict error level, 2 to 5 percent wrong answers. All 
 
 - Abstention training cut wrong answers by 35 to 91 percent in every model and dataset tested. On questions the models often know it also cost 6 to 12 points of correct answers.
 - Three wordings keep about 80 percent of the gain of five.
+- After Study 6 (not preregistered), for both Gemma 4 models one answer from the abstention-trained model without thinking scored as well as five answers from the untrained model with thinking, at a few hundred times less compute. For Qwen3-4B thinking still won.
 - Stricter training labels, grouping answers by meaning with an NLI model, early stopping and a thinking cascade did not help. Details are in `LAB_NOTEBOOK.md`.
 
 ## Repository layout

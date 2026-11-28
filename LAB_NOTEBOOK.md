@@ -527,3 +527,34 @@ models often know (TriviaQA), 6–12 points of correct answers. Agreement over w
 points of accuracy at 2–5 % error in every family and dataset tested; three wordings keep most of that. Neither
 the one-pass probe (dataset-dependent) nor stricter labels (pilot 7) has yet moved the agreement gain into a single
 answer. Forward work is paused here.
+
+### Exploratory after Study 6: trained model without thinking vs base model with thinking (not pre-registered)
+
+`analysis_v3/trained_vs_thinking.py`, output `logs/compare6/trained_vs_thinking.md`, new results in
+`results/s6x_<tag>_B_s<seed>/` (Study 6's own results only read). The Study 5 abstention adapters (TriviaQA,
+seeds 0 and 1, mean) were run with thinking off on exactly Study 6's 993 questions and Phi-3.5 wordings and scored
+with Study 6's frozen `study6/thinking_core.py`. Paired bootstrap over questions, 2,000 draws. Accuracy at 2–5 % error.
+
+| Model | Base, 1 call | Base, 5 wordings | Trained, 1 call | Trained, 5 wordings | Base + thinking, 1 call | Base + thinking, 5 wordings | Minutes base / trained / thinking |
+|---|---|---|---|---|---|---|---|
+| Qwen3-4B | 10.07 | 12.19 | 13.58 | 15.01 | 0.00 | 22.63 | 9 / 9 / 865 |
+| Gemma 4 E2B | 8.49 | 17.59 | 16.36 | 20.16 | 6.78 | 16.75 | 3 / 5 / 292 |
+| Gemma 4 E4B | 10.57 | 21.11 | 22.61 | 25.61 | 10.37 | 22.59 | 6 / 9 / 469 |
+
+| Difference (positive = trained without thinking better) | Qwen3-4B | Gemma 4 E2B | Gemma 4 E4B |
+|---|---|---|---|
+| Trained 1 call − base 1 call (what training adds) | +3.51 [+0.03, +8.16] | +7.87 [+1.80, +9.75] | +12.03 [+6.53, +16.58] |
+| Trained 5 − base 5 | +2.82 [−0.12, +6.19] | +2.57 [+0.20, +5.47] | +4.50 [+0.52, +8.95] |
+| Trained 1 call − thinking 5 | −9.05 [−13.58, −4.97] | −0.39 [−4.67, +3.88] | +0.02 [−6.33, +6.09] |
+| Trained 5 − thinking 5 | −7.62 [−11.73, −3.71] | +3.41 [−0.20, +7.10] | +3.02 [−2.77, +8.24] |
+| Trained 1 call − thinking 1 call | +13.58 [+10.76, +17.14] | +9.58 [+4.67, +12.82] | +12.24 [+7.40, +17.25] |
+
+- **Gemma 4:** one trained answer without thinking matches five thinking answers, at roughly 1–2 minutes against
+  292–469 for the whole set (a few hundred times less compute). Five trained wordings are about 3 points better,
+  intervals including 0.
+- **Qwen3-4B:** thinking with five wordings still wins clearly.
+- **Single answer against single answer:** trained beats thinking by 10–14 points in all three models; thinking
+  destroys the ranking value of the model's own confidence.
+- Caveats: not pre-registered; the adapters were trained on TriviaQA questions from a different reserve than these
+  test questions, but the same dataset; training itself costs a few hours once per model. Gemma 4 E4B seed 1 was
+  run in a second process after running out of GPU memory when loaded after the other five (no change to settings).
